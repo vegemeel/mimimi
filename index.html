@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>미미미 未未未 mimimi · 2027 연하장</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main id="stage" aria-label="미미미 2027 연하장">
+    <div id="frames" aria-hidden="true">
+      <img src="assets/1.svg" alt="">
+      <img src="assets/2.svg" alt="" hidden>
+      <img src="assets/3.svg" alt="" hidden>
+      <img src="assets/4.svg" alt="" hidden>
+      <img src="assets/5.svg" alt="" hidden>
+    </div>
+    <img id="front" src="assets/front.svg" alt="두 양이 뛰어오르는 2027년 연하장" hidden>
+    <section id="back" aria-label="연하장 뒷면" hidden>
+      <img src="assets/card.svg" alt="">
+      <p id="message" dir="auto"></p>
+    </section>
+    <nav aria-label="연하장 메뉴" hidden>
+      <button id="flip" aria-label="카드 뒤집기"><img src="assets/flip.svg" alt="Flip"></button>
+      <button id="write" hidden>Write</button>
+      <button id="share" hidden>Share</button>
+    </nav>
+    <div id="status" role="status"></div>
+    <noscript>연하장을 열려면 JavaScript를 켜주세요.</noscript>
+  </main>
+  <dialog id="editor">
+    <form id="form">
+      <label for="draft">새해 인사 쓰기</label>
+      <textarea id="draft" rows="5" maxlength="80" placeholder="새해 복 많이 받으세요!" required></textarea>
+      <output id="count"></output>
+      <div><button type="button" id="cancel">취소</button><button>완료</button></div>
+    </form>
+  </dialog>
+  <dialog id="links">
+    <label for="address">연하장 링크</label>
+    <input id="address" readonly>
+    <p>링크를 가진 사람은 누구나 메시지를 읽을 수 있어요.</p>
+    <button id="close">닫기</button><button id="copy">링크 복사</button>
+  </dialog>
+</body>
+</html>
